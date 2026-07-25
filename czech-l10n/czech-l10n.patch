@@ -1,0 +1,203 @@
+diff --git a/yoRadio/fonts/glcdfont.c b/yoRadio/fonts/glcdfont.c
+index 13c52fd..a551e98 100644
+--- a/yoRadio/fonts/glcdfont.c
++++ b/yoRadio/fonts/glcdfont.c
+@@ -141,36 +141,36 @@ static const unsigned char font[] PROGMEM = {
+ 0x00, 0x41, 0x36, 0x08, 0x00, 
+ 0x02, 0x01, 0x02, 0x04, 0x02, 
+ 0x70, 0x48, 0x44, 0x48, 0x70, 
+-0x00, 0x0E, 0x11, 0x0E, 0x00, 
+-0x00, 0x12, 0x1F, 0x10, 0x00, 
+-0x00, 0x12, 0x19, 0x16, 0x00, 
+-0x00, 0x11, 0x15, 0x0B, 0x00, 
+-0x00, 0x07, 0x04, 0x1F, 0x00, 
+-0x00, 0x17, 0x15, 0x09, 0x00, 
+-0x00, 0x0E, 0x15, 0x09, 0x00, 
+-0x00, 0x01, 0x1D, 0x03, 0x00, 
+-0x00, 0x0A, 0x15, 0x0A, 0x00, 
+-0x00, 0x12, 0x15, 0x0E, 0x00, 
+-0x00, 0x04, 0x04, 0x04, 0x00, 
+-0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 
+-0x3E, 0x00, 0x00, 0x00, 0x00, 
+-0x3E, 0x3E, 0x00, 0x00, 0x00, 
+-0x3E, 0x3E, 0x00, 0x3E, 0x00, 
+-0x3E, 0x3E, 0x00, 0x3E, 0x3E, 
+-0x58, 0x64, 0x04, 0x64, 0x58, 
+-0x7F, 0x3E, 0x1C, 0x08, 0x7F, 
+-0x7F, 0x08, 0x1C, 0x3E, 0x7F, 
+-0x7F, 0x7F, 0x00, 0x7F, 0x7F, 
+-0x08, 0x3E, 0x22, 0x22, 0x22, 
+-0x22, 0x22, 0x22, 0x3E, 0x08, 
+-0x40, 0x00, 0x40, 0x00, 0x40, 
+-0x60, 0x00, 0x40, 0x00, 0x40, 
+-0x60, 0x00, 0x70, 0x00, 0x40, 
+-0x60, 0x00, 0x70, 0x00, 0x78, 
+-0x7C, 0x00, 0x40, 0x00, 0x40, 
+-0x7C, 0x00, 0x7E, 0x00, 0x40, 
+-0x7C, 0x00, 0x7E, 0x00, 0x7F, 
+-0x1C, 0x77, 0x41, 0x41, 0x41, 
++0x20, 0x54, 0x54, 0xD4, 0xF8, // á
++0x38, 0xC4, 0x44, 0xC4, 0x48, // č
++0x38, 0xC4, 0x44, 0xC8, 0x7F, // ď
++0x38, 0x54, 0x54, 0xD4, 0x98, // é
++0x38, 0xD4, 0x54, 0xD4, 0x18, // ě
++0x00, 0x44, 0x7D, 0xC0, 0x80, // í
++0x7C, 0x88, 0x04, 0x84, 0x78, // ň
++0x38, 0x44, 0x44, 0xC4, 0xB8, // ó
++0x7C, 0x88, 0x04, 0x84, 0x08, // ř
++0x48, 0xD4, 0x54, 0xD4, 0x24, // š
++0x04, 0xBF, 0x44, 0xC0, 0x20, // ť
++0x3C, 0x40, 0x40, 0xA0, 0xFC, // ú
++0x3C, 0x40, 0xC0, 0x20, 0x7C, // ů
++0x0C, 0x50, 0x50, 0xD0, 0xBC, // ý
++0x44, 0xE4, 0x54, 0xCC, 0x44, // ž
++0x7C, 0x12, 0x11, 0x92, 0xFC, // Á
++0x3E, 0xC1, 0x41, 0xC1, 0x22, // Č
++0x7F, 0xC1, 0x41, 0xA2, 0x1C, // Ď
++0x7F, 0x49, 0x49, 0xC9, 0xC1, // É
++0x7F, 0xC9, 0x49, 0xC9, 0x41, // Ě
++0x00, 0x41, 0x7F, 0xC1, 0x80, // Í
++0x7F, 0x84, 0x08, 0x90, 0x7F, // Ň
++0x3E, 0x41, 0x41, 0xC1, 0xBE, // Ó
++0x7F, 0x89, 0x19, 0xA9, 0x46, // Ř
++0x46, 0xC9, 0x49, 0xC9, 0x31, // Š
++0x03, 0x81, 0x7F, 0x81, 0x03, // Ť
++0x3F, 0x40, 0x40, 0xC0, 0xBF, // Ú
++0x3F, 0x40, 0xC0, 0x40, 0x3F, // Ů
++0x07, 0x08, 0x70, 0x88, 0x87, // Ý
++0x61, 0xD1, 0x49, 0xC5, 0x43, // Ž
+ 0x41, 0x41, 0x41, 0x41, 0x41, 
+ 0x41, 0x41, 0x41, 0x7F, 0x00, 
+ 0x1C, 0x77, 0x41, 0x5D, 0x5D, 
+diff --git a/yoRadio/src/core/audiohandlers.h b/yoRadio/src/core/audiohandlers.h
+index ca6087c..f8e7123 100644
+--- a/yoRadio/src/core/audiohandlers.h
++++ b/yoRadio/src/core/audiohandlers.h
+@@ -39,14 +39,37 @@ void audio_bitrate(const char *info)
+ }
+ 
+ bool printable(const char *info) {
+-  if(L10N_LANGUAGE!=RU) return true;
+-  bool p = true;
+-  for (int c = 0; c < strlen(info); c++)
+-  {
+-    if ((uint8_t)info[c] > 0x7e || (uint8_t)info[c] < 0x20) p = false;
++  #ifndef CS
++    #define CS 3
++  #endif
++  if(L10N_LANGUAGE!=RU && L10N_LANGUAGE!=CS) return true;
++  // Validate the whole string as printable ASCII and/or well-formed UTF-8.
++  // Unlike the old first-byte-only heuristic, this also accepts mixed strings
++  // such as "Rádio Česko" (ASCII lead + diacritics) while still rejecting
++  // binary garbage that some streams put in ICY metadata.
++  size_t len = strlen(info);
++  if (!len) return false;
++  for (size_t c = 0; c < len; ) {
++    uint8_t b = (uint8_t)info[c];
++    if (b >= 0x20 && b <= 0x7e) { c++; continue; }        // printable ASCII
++    int nb;                                              // expected continuation bytes
++    if      (b >= 0xC2 && b <= 0xDF) nb = 1;             // 2-byte
++    else if (b == 0xE0)              nb = 2;             // 3-byte (2nd >= 0xA0)
++    else if (b >= 0xE1 && b <= 0xEC) nb = 2;
++    else if (b == 0xED)              nb = 2;             // 3-byte (2nd <= 0x9F, no surrog)
++    else if (b >= 0xEE && b <= 0xEF) nb = 2;
++    else if (b == 0xF0)              nb = 3;             // 4-byte (2nd >= 0x90)
++    else if (b >= 0xF1 && b <= 0xF3) nb = 3;
++    else if (b == 0xF4)              nb = 3;             // 4-byte (2nd <= 0x8F)
++    else return false;                                   // bare continuation / invalid lead / control
++    if (c + nb >= len) return false;                     // truncated sequence
++    for (int i = 1; i <= nb; i++) {
++      uint8_t cb = (uint8_t)info[c + i];
++      if (cb < 0x80 || cb > 0xBF) return false;
++    }
++    c += nb + 1;
+   }
+-  if (!p) p = (uint8_t)info[0] >= 0xC2 && (uint8_t)info[1] >= 0x80 && (uint8_t)info[1] <= 0xBF;
+-  return p;
++  return true;
+ }
+ 
+ void audio_showstation(const char *info) {
+diff --git a/yoRadio/src/displays/tools/l10n.h b/yoRadio/src/displays/tools/l10n.h
+index 0362e71..5b7182c 100644
+--- a/yoRadio/src/displays/tools/l10n.h
++++ b/yoRadio/src/displays/tools/l10n.h
+@@ -2,8 +2,13 @@
+ #define _display_l10n_h
+ namespace LANG{
+ //==================================================
++#ifndef CS
++  #define CS 3
++#endif
+ #if L10N_LANGUAGE==RU
+   #define L10N_PATH "../../../locale/displayL10n_ru.h"
++#elif L10N_LANGUAGE==CS
++  #define L10N_PATH "../../../locale/displayL10n_cs.h"
+ #else
+   #define L10N_PATH "../../../locale/displayL10n_en.h"
+ #endif
+diff --git a/yoRadio/src/displays/tools/utf8Rus.cpp b/yoRadio/src/displays/tools/utf8Rus.cpp
+index d5ec094..94f5321 100644
+--- a/yoRadio/src/displays/tools/utf8Rus.cpp
++++ b/yoRadio/src/displays/tools/utf8Rus.cpp
+@@ -92,7 +92,59 @@ char* utf8Rus(const char* str, bool uppercase) {
+         #endif
+       #endif
+       }
+-    } else {                              // ASCII
++    }
++#if !defined(DSP_LCD)
++    // Czech (and Slovak-compatible) diacritics -> font glyphs at 0x80-0x9D
++    // (see yoRadio/fonts/glcdfont.c). Glyphs live in glcdfont.c, which only
++    // applies to GFX displays, hence the !DSP_LCD guard.
++    else if (c == 0xC3 && str[i+1]) {
++      uint8_t n = (uint8_t)str[++i];
++      switch (n) {
++        case 0x81: out[outPos++] = 0x8F; break;                          // Á
++        case 0x89: out[outPos++] = 0x92; break;                          // É
++        case 0x8D: out[outPos++] = 0x94; break;                          // Í
++        case 0x93: out[outPos++] = 0x96; break;                          // Ó
++        case 0x9A: out[outPos++] = 0x9A; break;                          // Ú
++        case 0x9D: out[outPos++] = 0x9C; break;                          // Ý
++        case 0xA1: out[outPos++] = uppercase ? 0x8F : 0x80; break;       // á
++        case 0xA9: out[outPos++] = uppercase ? 0x92 : 0x83; break;       // é
++        case 0xAD: out[outPos++] = uppercase ? 0x94 : 0x85; break;       // í
++        case 0xB3: out[outPos++] = uppercase ? 0x96 : 0x87; break;       // ó
++        case 0xBA: out[outPos++] = uppercase ? 0x9A : 0x8B; break;       // ú
++        case 0xBD: out[outPos++] = uppercase ? 0x9C : 0x8D; break;       // ý
++        default: break;                                                  // non-Czech: skip
++      }
++    } else if (c == 0xC4 && str[i+1]) {
++      uint8_t n = (uint8_t)str[++i];
++      switch (n) {
++        case 0x8C: out[outPos++] = 0x90; break;                          // Č
++        case 0x8E: out[outPos++] = 0x91; break;                          // Ď
++        case 0x9A: out[outPos++] = 0x93; break;                          // Ě
++        case 0x8D: out[outPos++] = uppercase ? 0x90 : 0x81; break;       // č
++        case 0x8F: out[outPos++] = uppercase ? 0x91 : 0x82; break;       // ď
++        case 0x9B: out[outPos++] = uppercase ? 0x93 : 0x84; break;       // ě
++        default: break;
++      }
++    } else if (c == 0xC5 && str[i+1]) {
++      uint8_t n = (uint8_t)str[++i];
++      switch (n) {
++        case 0x87: out[outPos++] = 0x95; break;                          // Ň
++        case 0x98: out[outPos++] = 0x97; break;                          // Ř
++        case 0xA0: out[outPos++] = 0x98; break;                          // Š
++        case 0xA4: out[outPos++] = 0x99; break;                          // Ť
++        case 0xAE: out[outPos++] = 0x9B; break;                          // Ů
++        case 0xBD: out[outPos++] = 0x9D; break;                          // Ž
++        case 0x88: out[outPos++] = uppercase ? 0x95 : 0x86; break;       // ň
++        case 0x99: out[outPos++] = uppercase ? 0x97 : 0x88; break;       // ř
++        case 0xA1: out[outPos++] = uppercase ? 0x98 : 0x89; break;       // š
++        case 0xA5: out[outPos++] = uppercase ? 0x99 : 0x8A; break;       // ť
++        case 0xAF: out[outPos++] = uppercase ? 0x9B : 0x8C; break;       // ů
++        case 0xBE: out[outPos++] = uppercase ? 0x9D : 0x8E; break;       // ž
++        default: break;
++      }
++    }
++#endif
++    else {                              // ASCII
+     #if defined(DSP_LCD) && !defined(LCD_RUS)
+       char ch = (char)toupper(c);
+       if (ch == 7) ch = (char)165;
